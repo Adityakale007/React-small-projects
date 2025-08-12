@@ -1,0 +1,19 @@
+.counter_container{
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    padding: 1.5rem;
+    border: 2px solid black;
+    border-radius: 4px;
+    border-radius: 15px;
+}
+#btn{
+    width: 25%;
+    padding: 0.6rem;
+    color: azure;
+    background-color: rgb(120, 85, 168);
+    border-radius: 15px;
+}

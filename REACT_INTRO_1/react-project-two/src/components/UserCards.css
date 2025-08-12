@@ -1,0 +1,20 @@
+.user_container{
+    background-color: rgb(253, 227, 179);
+    padding: 20px;
+    color: black;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 0.4rem;
+
+    margin: 1rem;
+}
+#user_image{
+    height: 60%;
+    width: 70%;
+    border-radius: 50%;
+    
+}
